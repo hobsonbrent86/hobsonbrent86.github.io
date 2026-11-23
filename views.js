@@ -93,60 +93,6 @@
         ]
       }
     ],
-    car: [
-      {
-        id: "steer",
-        kicker: "Steering wheel",
-        title: "Running it",
-        lead: "Owns the plan, the people, and the result.",
-        examples: [
-          ["Wytebox", "Founder and CEO. Owns positioning, the roadmap, and the P&L. Also fundraising, enterprise sales, and the weekly operating review."],
-          ["BIOBIZZ", "General manager. Started the North American subsidiary and led the team that grew revenue in the first year."],
-          ["Benefits for Fallen Heroes", "COO and board member. Original incorporator. Wrote the bylaws, filed the entity, and ran day-to-day operations."],
-          ["Unitek", "Marketing director for 25+ people. That covered internal staff, offshore development and infrastructure, and an agency."],
-          ["Atlassian", "Senior media leader. Portfolio scope on the order of $100M a year, with a team running Agile, Kanban, and SAFe."]
-        ]
-      },
-      {
-        id: "engine",
-        kicker: "Engine",
-        title: "The technical work",
-        lead: "Architecture, data, and the systems that make a campaign or a product repeatable.",
-        examples: [
-          ["Wytebox", "Architected the product. Retrieval, persistent data, and a fleet of agents. Python, APIs, and MCP. Usable from a command line and in plain language."],
-          ["Wytebox", "68 agents across inbound, outbound, lifecycle, operations, and brand. They run the day-to-day."],
-          ["Workday", "ETL with Airbyte, dbt, and Spark. Tableau and Looker for the numbers leadership used. APIs across CRM, CDP, and marketing automation."],
-          ["Distribution", "Jamf, Intune, Automox, and NinjaOne. Supabase under the product. A VPS for the agent that stays on."],
-          ["CollabNet", "WordPress design and development, beside Salesforce and Marketo admin."]
-        ]
-      },
-      {
-        id: "drivetrain",
-        kicker: "Drivetrain",
-        title: "Between the teams",
-        lead: "The work between product, sales, finance, admissions, and agencies.",
-        examples: [
-          ["Atlassian", "Product, engineering, content, design, sales, and agencies shared a launch calendar, a brief, and a readout after."],
-          ["Workday", "Finance and sales on forecast-friendly numbers, budget pacing, and long-cycle journeys."],
-          ["Unitek", "Admissions and marketing measured the work by enrollment."],
-          ["CollabNet", "Worked with sales on which leads they would accept, and on pipeline."],
-          ["Wytebox", "Product, sales, and marketing in the same week. The message, the sequence, and the product have to match."]
-        ]
-      },
-      {
-        id: "wheel",
-        kicker: "Wheel",
-        title: "The base",
-        lead: "Starting the company, the system under it, and checking the work against the numbers.",
-        examples: [
-          ["Wytebox", "Took it from an idea to a production system."],
-          ["BIOBIZZ", "A subsidiary that did not exist. Research first, then a market plan, then revenue in year one."],
-          ["Benefits for Fallen Heroes", "Wrote the bylaws, filed the entity, built a three-year forecast, and ran the daily operation."],
-          ["Workday and CollabNet", "The CRM, the automation, and the analytics had to describe the same account."],
-          ["The habit", "Stay close to the work. That includes PPC, the website, the pipeline, and the code. Tests get a kill date. Reports are written for a leadership team."]
-        ]
-      }
-    ],
     stack: [
       {
         id: "ai", band: "AI", span: "76%", chip: "AI",
@@ -1095,21 +1041,6 @@
     return wrap;
   }
 
-  function carView() {
-    var wrap = document.createElement("div");
-    wrap.className = "car-wrap";
-    wrap.innerHTML = [
-      '<div class="car-photo">',
-      '<img src="car-cutaway.png" alt="Cutaway of a car. Engine, steering wheel, drivetrain, and rear wheel can be inspected.">',
-      '<button type="button" class="hot car-hit" data-id="drivetrain" aria-label="Drivetrain" style="left:33%;top:36%;width:46%;height:28%"></button>',
-      '<button type="button" class="hot car-hit car-hit-round" data-id="engine" aria-label="Engine" style="left:11%;top:50%;width:25%;height:20%"></button>',
-      '<button type="button" class="hot car-hit car-hit-round" data-id="steer" aria-label="Steering wheel" style="left:39%;top:18%;width:14%;height:18%"></button>',
-      '<button type="button" class="hot car-hit car-hit-round" data-id="wheel" aria-label="Rear wheel" style="left:76%;top:38%;width:16%;height:30%"></button>',
-      '</div>'
-    ].join("");
-    return wrap;
-  }
-
   function stackView() {
     var wrap = document.createElement("div");
     wrap.className = "stack";
@@ -1153,7 +1084,7 @@
     return wrap;
   }
 
-  var builders = { funnel: funnelView, car: carView, stack: stackView };
+  var builders = { funnel: funnelView, stack: stackView };
 
   function render(view) {
     current = view;
