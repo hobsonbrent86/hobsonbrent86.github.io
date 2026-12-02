@@ -4,9 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Brent Hobson</title>
-  <meta name="description" content="Brent Hobson is founder and CEO of Wytebox. He builds the product and has run marketing at enterprise scale.">
+  <meta name="description" content="Brent Hobson is founder and CEO of Wytebox, where he led product and growth. Before that, 17 years of marketing at Atlassian, Workday, CollabNet, and Unitek.">
   <meta name="theme-color" content="#0c0b09">
   <script>
+    document.documentElement.classList.add("js");
     try {
       if (localStorage.getItem("theme") === "light") {
         document.documentElement.setAttribute("data-theme", "light");
@@ -15,8 +16,12 @@
     } catch (e) {}
   </script>
   <meta property="og:title" content="Brent Hobson">
-  <meta property="og:description" content="Founder and CEO of Wytebox. Product, media, and the systems behind the work.">
+  <meta property="og:description" content="Founder and CEO of Wytebox. Product and growth, backed by 17 years of marketing at Atlassian, Workday, CollabNet, and Unitek.">
   <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://hobsonbrent86.github.io/">
+  <meta property="og:image" content="https://hobsonbrent86.github.io/brent-hobson.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://hobsonbrent86.github.io/">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230c0b09'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia,serif' font-size='13' fill='%23f3efe6'%3EBH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,7 +68,10 @@
       <a href="#agents">Agents</a>
       <a href="#views">Views</a>
       <a href="#contact">Contact</a>
-      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false">Light mode</button>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Switch to light mode">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6z"/></svg>
+      </button>
     </nav>
   </header>
 
@@ -71,20 +79,22 @@
     <section class="hero" id="top">
       <div class="hero-main">
         <div class="hero-copy">
-          <p class="eyebrow">Greater Tampa Bay Area</p>
+          <p class="eyebrow">Founder and CEO, Wytebox</p>
           <h1>Brent Hobson</h1>
-          <p class="lede">Founder and CEO of Wytebox. I built the product from an idea to a production system.</p>
-          <p class="deck">Before this I led media at Atlassian, marketing systems at Workday, and the marketing organizations at CollabNet and Unitek.</p>
+          <p class="lede">As founder of Wytebox I drove product and growth together. I built the platform, then took it to market with the positioning, pipeline, and pilots.</p>
+          <p class="deck">Before that I spent 17 years in growth and marketing. I led media at Atlassian, marketing systems at Workday, and the marketing organizations at CollabNet and Unitek.</p>
           <div class="hero-actions">
-            <a class="button" href="mailto:hobson.brent@yahoo.com">hobson.brent@yahoo.com</a>
+            <a class="button" href="mailto:hobson.brent@yahoo.com">Email me</a>
+            <a class="text-link" href="https://www.linkedin.com/in/brent-hobson-83293a44" target="_blank" rel="noopener">LinkedIn</a>
             <a class="text-link" href="https://www.wytebox.ai" target="_blank" rel="noopener">wytebox.ai</a>
           </div>
+          <p class="status"><span class="status-dot" aria-hidden="true"></span>Open to growth and marketing leadership roles. Greater Tampa Bay Area or remote.</p>
         </div>
         <figure class="portrait">
           <img src="brent-hobson.jpg" alt="Brent Hobson" width="1024" height="1024">
         </figure>
       </div>
-      <dl class="stats">
+      <dl class="stats" data-reveal>
         <div>
           <dt>Portfolio media</dt>
           <dd>~$100M</dd>
@@ -112,10 +122,10 @@
       <div class="section-head">
         <p class="eyebrow">Work</p>
         <h2>Selected work.</h2>
-        <p>Brand campaigns I helped lead, the repositories behind the work, and Wytebox in public.</p>
+        <p>Brand campaigns I helped lead at Atlassian and Workday, and where to find Wytebox and my code.</p>
       </div>
 
-      <div class="cards">
+      <div class="cards" data-reveal>
         <article class="card">
           <button class="thumb" type="button" data-video="CTETwaQ1dqI" data-title="Atlassian, Impossible Alone">
             <img src="https://i.ytimg.com/vi/CTETwaQ1dqI/hqdefault.jpg" alt="Still from the Atlassian Impossible Alone film">
@@ -125,20 +135,20 @@
             <p class="eyebrow">Atlassian</p>
             <h3>Impossible Alone</h3>
             <p>Brand film in the Impossible Alone series.</p>
-            <button class="text-link" type="button" data-video="CTETwaQ1dqI" data-title="Atlassian, Impossible Alone">Watch spot one</button>
+            <button class="text-link" type="button" data-video="CTETwaQ1dqI" data-title="Atlassian, Impossible Alone">Watch the film</button>
           </div>
         </article>
 
         <article class="card">
           <button class="thumb" type="button" data-video="sSr83pj77fg" data-title="Impossible Alone, American Heart Association">
-            <img src="https://i.ytimg.com/vi/sSr83pj77fg/hqdefault.jpg" alt="Still from the Atlassian film about the American Heart Association and CPR">
+            <img class="letterboxed" src="https://i.ytimg.com/vi/sSr83pj77fg/hqdefault.jpg" alt="Still from the Atlassian film about the American Heart Association and CPR">
             <span class="play" aria-hidden="true"></span>
           </button>
           <div class="card-body">
             <p class="eyebrow">Atlassian</p>
             <h3>Impossible Alone, CPR</h3>
             <p>How the American Heart Association scales CPR training with Atlassian.</p>
-            <button class="text-link" type="button" data-video="sSr83pj77fg" data-title="Impossible Alone, American Heart Association">Watch spot two</button>
+            <button class="text-link" type="button" data-video="sSr83pj77fg" data-title="Impossible Alone, American Heart Association">Watch the film</button>
           </div>
         </article>
 
@@ -155,48 +165,41 @@
           </div>
         </article>
 
-        <article class="card card-plain">
-          <div class="card-body">
-            <p class="eyebrow">GitHub</p>
-            <h3>Personal</h3>
-            <p>Code I write and keep under my own name.</p>
-            <p class="link-row">
-              <a class="text-link" href="https://github.com/hobsonbrent86" target="_blank" rel="noopener">GitHub</a>
-              <a class="text-link" href="https://hobsonbrent86.github.io/" target="_blank" rel="noopener">hobsonbrent86.github.io</a>
-            </p>
-          </div>
-        </article>
+      </div>
 
-        <article class="card card-plain">
-          <div class="card-body">
-            <p class="eyebrow">GitHub</p>
-            <h3>Wytebox</h3>
-            <p>Company repositories. Product, agents, and the systems around them.</p>
+      <div class="elsewhere" data-reveal>
+        <div>
+          <p class="eyebrow">Wytebox</p>
+          <p>The company site, the blog, and the video channel I ran as founder.</p>
+          <p class="link-row">
+            <a class="text-link" href="https://www.wytebox.ai" target="_blank" rel="noopener">wytebox.ai</a>
+            <a class="text-link" href="https://www.wytebox.ai/blog" target="_blank" rel="noopener">Blog</a>
+            <a class="text-link" href="https://www.youtube.com/@wytebox" target="_blank" rel="noopener">YouTube</a>
+          </p>
+        </div>
+        <div>
+          <p class="eyebrow">Company code</p>
+          <p>The Wytebox product, its agents, and the systems around them.</p>
+          <p class="link-row">
             <a class="text-link" href="https://github.com/Wytebox-Inc" target="_blank" rel="noopener">github.com/Wytebox-Inc</a>
-          </div>
-        </article>
-
-        <article class="card card-plain">
-          <div class="card-body">
-            <p class="eyebrow">Wytebox</p>
-            <h3>Site, blog, video</h3>
-            <p>The company site, the blog, and the YouTube channel.</p>
-            <p class="link-row">
-              <a class="text-link" href="https://www.wytebox.ai" target="_blank" rel="noopener">wytebox.ai</a>
-              <a class="text-link" href="https://www.wytebox.ai/blog" target="_blank" rel="noopener">Blog</a>
-              <a class="text-link" href="https://www.youtube.com/@wytebox" target="_blank" rel="noopener">YouTube</a>
-            </p>
-          </div>
-        </article>
+          </p>
+        </div>
+        <div>
+          <p class="eyebrow">Personal code</p>
+          <p>Projects I write and keep under my own name, including this site.</p>
+          <p class="link-row">
+            <a class="text-link" href="https://github.com/hobsonbrent86" target="_blank" rel="noopener">github.com/hobsonbrent86</a>
+          </p>
+        </div>
       </div>
     </section>
 
     <section class="section" id="record">
       <div class="section-head">
         <p class="eyebrow">Record</p>
-        <h2>Where the work happened.</h2>
+        <h2>Where I've led.</h2>
       </div>
-      <ol class="roles">
+      <ol class="roles" data-reveal>
         <li>
           <div class="role-meta">
             <p class="dates">Jan 2024 - Present</p>
@@ -205,9 +208,14 @@
           <div class="role-body">
             <h3>Wytebox</h3>
             <p class="title">Chief Executive Officer &amp; Founder</p>
-            <p>Founded the company and run it. Owns positioning, the roadmap, and the P&amp;L.</p>
-            <p>Wytebox is an enterprise context layer for AI agents. It captures how work happens without connectors, maps that work to projects and goals, and exposes the context through MCP. The product is usable from a command line and in plain language.</p>
-            <p>Architected it from scratch, including retrieval, persistent data, and a fleet of agents for revenue and optimization. Shipped the production system in Python. Distributed it through MDM, hands-on with Jamf, Intune, Automox, and NinjaOne. The data layer runs on Supabase.</p>
+            <p>Co-founded the company and led product and growth as CEO. Owned positioning, the roadmap, and the P&amp;L.</p>
+            <ul class="role-points">
+              <li><strong>Product.</strong> Architected the platform from scratch, including retrieval, persistent data, and a fleet of agents. Shipped the production system in Python and distributed it through Jamf, Intune, Automox, and NinjaOne.</li>
+              <li><strong>Go to market.</strong> Wrote the positioning and built the site, blog, and category pages from research on how competitors tell their story.</li>
+              <li><strong>Pipeline.</strong> Ran email, LinkedIn, and phone sequences by vertical cohort in Apollo and HubSpot. Led enterprise sales, pilots, and partner conversations with pipeline reporting and no separate ops team.</li>
+              <li><strong>Retention.</strong> Watched activation and repeat usage weekly and flagged churn risk from declining usage before renewal.</li>
+              <li><strong>Operations.</strong> Put 68 agents to work across inbound, outbound, lifecycle, finance, and brand so a small team could run like a larger one.</li>
+            </ul>
           </div>
         </li>
         <li>
@@ -290,10 +298,6 @@
           <p>English and Spanish, native. Dutch, professional. German and French, limited.</p>
           <p class="quiet">Pragmatic Marketing Foundations. Google Ads Certification.</p>
         </div>
-        <div>
-          <p class="eyebrow">Tools in regular use</p>
-          <p>Python, TypeScript, SQL, React, Supabase, WordPress. AWS and GCP. Neo4j, vector stores, and RAG. HubSpot, Salesforce, Marketo, Pardot, Iterable, ActionIQ. Jira, Asana, ClickUp, Slack, Notion. Photoshop, Canva. Xero, Stripe, Mercury, Gusto. Airbyte, dbt, Spark, Looker, Tableau, Google Analytics. Jamf, Intune, Cursor, MCP.</p>
-        </div>
       </div>
     </section>
 
@@ -301,7 +305,7 @@
       <div class="section-head">
         <p class="eyebrow">Agents</p>
         <h2>68 agents across five parts of the business.</h2>
-        <p>They live in the GitHub repositories and run the day-to-day at Wytebox. Search or filter the list.</p>
+        <p>As founder I built these to run the day-to-day at Wytebox, so a small team could cover pipeline, customers, and the books. Search or filter the list.</p>
       </div>
       <div class="agent-bar">
         <label class="search">
@@ -323,12 +327,12 @@
     <section class="section" id="views">
       <div class="section-head">
         <p class="eyebrow">Views</p>
-        <h2>A few ways to look at the work.</h2>
-        <p>Hover a tool or a funnel stage. The window fills with the work behind it.</p>
+        <h2>The funnel I run and the stack I build on.</h2>
+        <p>Pick a stage or a tool. The panel shows what I did there and how I measured it.</p>
       </div>
       <div class="view-tabs" role="tablist" aria-label="Career views">
-        <button type="button" class="view-tab" role="tab" id="tab-stack" aria-controls="view-panel" aria-selected="true">Stack</button>
-        <button type="button" class="view-tab" role="tab" id="tab-funnel" aria-controls="view-panel" aria-selected="false" tabindex="-1">Funnel</button>
+        <button type="button" class="view-tab" role="tab" id="tab-funnel" aria-controls="view-panel" aria-selected="true">Funnel</button>
+        <button type="button" class="view-tab" role="tab" id="tab-stack" aria-controls="view-panel" aria-selected="false" tabindex="-1">Stack</button>
       </div>
       <div class="view-stage" id="view-panel">
         <div id="view-canvas"></div>
@@ -350,8 +354,12 @@
   </main>
 
   <footer class="site-footer">
-    <p>Brent Hobson</p>
-    <p><a href="https://www.linkedin.com/in/brent-hobson-83293a44" target="_blank" rel="noopener">LinkedIn</a></p>
+    <p>Brent Hobson. Founder and CEO, Wytebox.</p>
+    <p class="link-row">
+      <a href="https://www.linkedin.com/in/brent-hobson-83293a44" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/hobsonbrent86" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.wytebox.ai" target="_blank" rel="noopener">Wytebox</a>
+    </p>
   </footer>
 
   <dialog id="player">

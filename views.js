@@ -3,93 +3,90 @@
     funnel: [
       {
         id: "tof",
-        label: "Top of funnel",
+        label: "Awareness",
         span: "100%",
         kicker: "Top of funnel",
-        title: "Brand",
-        lead: "Work that makes a company visible before someone is ready to buy.",
+        title: "Brand and demand",
+        lead: "Getting a company known before anyone is ready to buy, and paying for it in a way finance can follow.",
+        measures: ["Reach", "Share of search", "Cost per visit"],
         examples: [
-          ["Atlassian", "Impossible Alone films, the F1 sponsorship, and television, planned with the digital work."],
+          ["Atlassian", "Impossible Alone films, the F1 sponsorship, and television, planned together with the digital media on a portfolio of about $100M a year."],
           ["Workday", "Business Caddie, the global spot with Phil Mickelson, across television, digital, print, and outdoor."],
           ["Unitek", "A multi-million-dollar mix of TV, radio, outdoor, and print, run beside paid search."],
-          ["BIOBIZZ", "Opened the North American brand. Primary research on US partners, then the market plan."],
-          ["Wytebox", "Site, blog, and category pages built from how competitors actually structure their story."]
+          ["Wytebox", "As founder, wrote the positioning and built the site, blog, and category pages from research on how competitors tell their story."]
         ]
       },
       {
         id: "mof",
-        label: "Middle of funnel",
-        span: "86%",
+        label: "Consideration",
+        span: "88%",
         kicker: "Middle of funnel",
-        title: "Consideration",
-        lead: "People who know the name and have not asked to talk.",
+        title: "Nurture and lifecycle",
+        lead: "People who know the name and have not asked to talk yet.",
+        measures: ["Engaged accounts", "MQLs", "Lifecycle conversion"],
         examples: [
-          ["Atlassian", "Lifecycle and ABM across Jira and the rest of the portfolio. Email, SMS, push, web, and paid. Portfolio media on the order of $100M a year."],
-          ["Workday", "Lead generation and personalization for an enterprise platform. Audience, rule, and page kept in line."],
+          ["Atlassian", "Lifecycle and ABM across Jira and the rest of the portfolio, over email, SMS, push, web, and paid."],
+          ["Workday", "Lead generation and personalization for an enterprise platform, with the audience, the rule, and the page kept in line."],
           ["CollabNet", "Marketo nurture against Salesforce, so the email and the CRM described the same buyer."],
-          ["Unitek", "Email and direct mail for people who had inquired and had not applied."],
-          ["Wytebox", "Email, LinkedIn, and phone sequences for CEO, ICP, Florida, nursing, workforce, and transportation cohorts."]
+          ["Wytebox", "Email, LinkedIn, and phone sequences by vertical cohort, with agents watching caps, replies, and deliverability."]
         ]
       },
       {
         id: "bof",
-        label: "Bottom of funnel",
-        span: "72%",
+        label: "Pipeline",
+        span: "76%",
         kicker: "Bottom of funnel",
-        title: "Pipeline",
-        lead: "Turning a program into a lead sales will take, with a number finance can check.",
+        title: "Pipeline and conversion",
+        lead: "Turning programs into opportunities sales will work, with a number finance can check.",
+        measures: ["Pipeline sourced", "Cost per opportunity", "Win rate"],
         examples: [
-          ["Workday", "Cost shown beside pipeline. The path from first response to a lead sales could work."],
-          ["CollabNet", "A lead passed to sales when the lifecycle said it was ready, with context. SEO and SEM on a $1M+ budget."],
-          ["Atlassian", "Sat with product and engineering so the market story matched what sales was about to show. Spend moved when pipeline contribution was weak."],
-          ["Unitek", "PPC and admissions on enrollment. Budget moved when a channel or a market missed."],
-          ["Wytebox", "Enterprise sales, pilots, and partner conversations, with pipeline reporting and no separate ops team behind it."]
+          ["Atlassian", "Moved spend when pipeline contribution was weak, and kept the market story in line with what sales was about to show."],
+          ["Workday", "Showed cost beside pipeline so leadership could see which programs earned their budget."],
+          ["CollabNet", "Owned SEO and SEM on a $1M+ budget and passed leads to sales when the lifecycle said they were ready."],
+          ["Wytebox", "Led enterprise sales, pilots, and partner conversations as founder, with pipeline reporting and no separate ops team."]
         ],
         breakAfter: true
       },
       {
         id: "post",
-        label: "Post-conversion",
-        span: "64%",
-        kicker: "Post-conversion",
-        title: "The first months",
-        lead: "The handoff, the intake, and whether the new account actually starts.",
+        label: "Activation",
+        span: "66%",
+        kicker: "After the sale",
+        title: "Onboarding and activation",
+        lead: "Whether a new account actually starts using what it bought.",
+        measures: ["Time to first value", "Activation rate", "Weekly active usage"],
         examples: [
-          ["Wytebox", "Activation and repeat usage watched weekly. Onboarding across Workspace, Jamf, Intune, and the other apps. The product ships through MDM."],
-          ["Workday", "Manual campaign and routing work replaced with systems. Operational efficiency up 40%."],
-          ["Unitek", "Intake rebuilt when lead volume outran the team. Handoffs with admissions renegotiated."],
-          ["Atlassian", "Brand spend, nurture, and the sales handoff were planned together, including bottom-up adoption."],
-          ["CollabNet", "The page, the email, and the ad used the same offer through the handoff."]
+          ["Wytebox", "Watched activation and repeat usage weekly. Onboarding ran through the device-management tools IT already used."],
+          ["Workday", "Replaced manual campaign and routing work with systems and raised operational efficiency 40%."],
+          ["Unitek", "Rebuilt intake when lead volume outran the team, and reset the handoff with admissions."]
         ]
       },
       {
         id: "retain",
         label: "Retention",
-        span: "64%",
-        kicker: "Retention",
-        title: "Keeping the account",
-        lead: "Usage, renewal risk, and the decision to stop a program that is not holding.",
+        span: "66%",
+        kicker: "After the sale",
+        title: "Retention and expansion",
+        lead: "Keeping the account, growing it, and stopping programs that do not hold up.",
+        measures: ["Net revenue retention", "Churn", "Incrementality"],
         examples: [
-          ["Atlassian", "Retention, attribution, and incrementality on lifecycle programs, measured past the first click."],
-          ["Wytebox", "Churn flagged from declining usage before the renewal talk. Retention tests given a kill date before they launched."],
-          ["Workday", "Sales programs covered expansion and new logos."],
-          ["BIOBIZZ", "First-year revenue came with distributor relationships that could grow."],
-          ["Wytebox", "A weekly health digest of usage."]
+          ["Atlassian", "Measured retention, attribution, and incrementality on lifecycle programs well past the first click."],
+          ["Wytebox", "Flagged churn risk from declining usage before the renewal talk, and gave every retention test a kill date."],
+          ["BIOBIZZ", "Grew first-year revenue for the new North American subsidiary through distributor relationships built to expand."]
         ]
       },
       {
-        id: "csm",
-        label: "CSM",
-        span: "64%",
-        kicker: "Customer success",
-        title: "After the sale, with the account team",
-        lead: "Sat with the people who own the account and gave them a readout for the review.",
+        id: "cs",
+        label: "Customer success",
+        span: "66%",
+        kicker: "After the sale",
+        title: "Working with the account team",
+        lead: "Giving the people who own the account a clear readout for their review.",
+        measures: ["Health score", "Advocates", "Expansion pipeline"],
         examples: [
-          ["Atlassian", "Gainsight and LaunchDarkly were used with analytics partners on journeys, flagged experiences, and campaign learnings."],
-          ["Atlassian", "QBR-style reviews with field, portfolio marketing, and customer success on launches and on which advocates could be asked again."],
-          ["Workday", "Sat with customer success and sales on which segments and messages were actually landing."],
-          ["Wytebox", "Health posted to the CS channel. Advisor reviews cover usage, pipeline, and what to change next."],
-          ["Wytebox", "Renewal risk came from product usage."]
+          ["Atlassian", "Ran QBR-style reviews with field, portfolio marketing, and customer success, using Gainsight and LaunchDarkly data on journeys and flagged experiences."],
+          ["Workday", "Worked with customer success and sales on which segments and messages were landing."],
+          ["Wytebox", "Posted a weekly account health digest and ran advisor reviews on usage, pipeline, and what to change next."]
         ]
       }
     ],
@@ -335,7 +332,7 @@
         title: "Data",
         lead: "This is the path from a raw event to a number someone will use. Capture, stream, store, transform, then a report.",
         examples: [
-          ["Wytebox", "Postgres in Supabase is the record. Redpanda carries the stream. Railway runs the workers. Neo4j holds the graph after enrichment."],
+          ["Wytebox", "On the multi-tenant side, Postgres in Supabase was the record, Redpanda carried the stream, and Railway ran the workers. Single-tenant customers got the same pipeline on AWS. Neo4j held the graph after enrichment."],
           ["Workday", "Airbyte ingested, dbt transformed, and Spark handled the volume. A CDP sat between behavior and personalization."],
           ["Measurement", "Tableau, Looker, and Google Analytics. The report had to match the CRM and hold up in a finance meeting."]
         ]
@@ -344,7 +341,7 @@
         id: "supabase", band: "Data", span: "95%", chip: "Supabase",
         kicker: "Data",
         title: "Supabase",
-        lead: "Supabase is the Wytebox system of record. Postgres holds tenant data, auth holds identity, and row-level security keeps one account from reading another.",
+        lead: "Supabase was the backend for multi-tenant Wytebox. Postgres held tenant data, auth held identity, and row-level security kept one account from reading another.",
         examples: [
           ["Wytebox", "Activity lands here after ingest. The product, the agents, and MCP all read this store. The graph and the vectors are projections of it."]
         ]
@@ -353,7 +350,7 @@
         id: "postgres", band: "Data", span: "95%", chip: "Postgres",
         kicker: "Data",
         title: "Postgres",
-        lead: "Postgres holds the rows. On Wytebox that database is Supabase. On AWS the same schema is RDS or Aurora, with the same row-level rules.",
+        lead: "Postgres holds the rows. Multi-tenant Wytebox used Supabase. Single-tenant deployments used RDS or Aurora on AWS, with the same schema and row-level rules.",
         examples: [
           ["Wytebox", "Schema, backups, and account scope live here. Neo4j and pgvector point at these rows. They do not replace them."]
         ]
@@ -374,7 +371,7 @@
         title: "Railway",
         lead: "Railway runs the Wytebox workers that cannot be a short web request. They ingest, decrypt, chunk, call the model, and sync the graph.",
         examples: [
-          ["Wytebox", "Those consumers are the enrichment pipeline. The same jobs move onto AWS compute when the data plane is in one account."]
+          ["Wytebox", "Those consumers are the multi-tenant enrichment pipeline. Single-tenant customers ran the same jobs on their own AWS compute."]
         ]
       },
       {
@@ -648,10 +645,10 @@
         id: "cloud", band: "Cloud", span: "100%", chip: "Cloud",
         kicker: "Cloud",
         title: "AWS and GCP",
-        lead: "AWS is the account Wytebox runs the data plane in. On GCP, Vertex, a NoSQL store, and vector search were used to build RAG on our data, with object storage for the files.",
+        lead: "Wytebox ran two ways. Single-tenant customers got their own AWS deployment. Multi-tenant customers ran on Supabase. On GCP, Vertex, a NoSQL store, and vector search were used to build RAG on our data.",
         examples: [
           ["AWS", "EC2, ECS, and EKS for long jobs. Lambda for short ones. RDS and Aurora for the record. S3 for objects. MSK for the stream. VPC, IAM, and KMS around the account. Bedrock when the model stays in AWS."],
-          ["Wytebox", "Postgres, the bus, the workers, secrets, mail, and artifacts are built to live in one AWS organization."],
+          ["Wytebox", "A single-tenant customer got Postgres, the bus, the workers, secrets, mail, and artifacts inside one dedicated AWS deployment."],
           ["GCP", "Vertex for the model and the embeddings. A NoSQL store for the records. Vector search for recall. Cloud Storage for the files. BigQuery, Pub/Sub, Cloud SQL, and the compute products around that system."]
         ]
       },
@@ -659,7 +656,7 @@
         id: "aws", band: "Cloud", span: "100%", chip: "AWS",
         kicker: "Cloud",
         title: "AWS",
-        lead: "The AWS work is the whole account. Compute, databases, streaming, storage, network, identity, keys, delivery, and model APIs are how the Wytebox data plane is run.",
+        lead: "AWS is where single-tenant Wytebox customers ran. Each got its own compute, databases, streaming, storage, network, identity, keys, delivery, and model APIs.",
         examples: [
           ["Compute", "EC2, ECS, EKS, and Lambda. Workers that ingest and enrich, and short calls that should end with the request."],
           ["Data", "RDS and Aurora for Postgres. S3 for objects and artifacts. MSK for the Kafka-compatible stream the desktop already speaks."],
@@ -697,7 +694,7 @@
         id: "rds", band: "Cloud", span: "100%", chip: "RDS and Aurora",
         kicker: "AWS",
         title: "RDS and Aurora",
-        lead: "RDS and Aurora are Postgres inside the AWS account. The schema and the row-level rules match the Supabase record, once that record lives with the rest of the data plane.",
+        lead: "RDS and Aurora were Postgres for single-tenant customers on AWS. The schema and the row-level rules matched the multi-tenant Supabase record.",
         examples: [
           ["Wytebox", "Tenant data and activity after ingest live here. The graph and the vectors still point at these rows."]
         ]
@@ -715,9 +712,9 @@
         id: "msk", band: "Cloud", span: "100%", chip: "MSK",
         kicker: "AWS",
         title: "MSK",
-        lead: "MSK is the Kafka-compatible stream inside AWS. The Wytebox desktop already publishes with Kafka, TLS, and SCRAM, so the bus can move without a new agent contract.",
+        lead: "MSK was the Kafka-compatible stream for single-tenant customers on AWS. The Wytebox desktop publishes with Kafka, TLS, and SCRAM, so the same agent worked on either bus.",
         examples: [
-          ["Wytebox", "Encrypted activity in, enrichment events out. Redpanda is the bus in production. MSK is that bus inside the AWS account."]
+          ["Wytebox", "Encrypted activity in, enrichment events out. Redpanda carried it for multi-tenant customers and MSK for single-tenant ones."]
         ]
       },
       {
@@ -744,7 +741,7 @@
         title: "Secrets Manager",
         lead: "Secrets Manager injects credentials into AWS compute. They are not committed to the repo, and they sit under IAM with the rest of the account.",
         examples: [
-          ["Wytebox", "Database, bus, and model credentials for the workers. Infisical does this job where the runtime is not in AWS yet."]
+          ["Wytebox", "Database, bus, and model credentials for single-tenant workers. Infisical did the same job on the multi-tenant side."]
         ]
       },
       {
@@ -911,7 +908,7 @@
         title: "Infisical",
         lead: "Infisical stores Wytebox credentials and syncs them into Vercel, Railway, and edge functions. It does not hold activity content.",
         examples: [
-          ["Wytebox", "This covers the runtimes that are not inside AWS yet. Secrets Manager is the same job once that compute is in the AWS account."]
+          ["Wytebox", "This covered the multi-tenant runtimes. Secrets Manager did the same job in single-tenant AWS deployments."]
         ]
       },
       {
@@ -920,7 +917,7 @@
         title: "GitHub",
         lead: "GitHub holds the Wytebox repos, the review before merge, and the desktop release channel.",
         examples: [
-          ["Wytebox", "Code is reviewed before it merges. Desktop updates can come from GitHub releases, or from S3 and CloudFront when that channel is in AWS."]
+          ["Wytebox", "Code is reviewed before it merges. Desktop updates came from GitHub releases, or from S3 and CloudFront for single-tenant AWS customers."]
         ]
       },
       {
@@ -949,7 +946,7 @@
   var tabButtons = Array.prototype.slice.call(document.querySelectorAll(".view-tab"));
   if (!canvas || !win || !tabButtons.length) return;
 
-  var current = "stack";
+  var current = "funnel";
 
   function itemById(view, id) {
     var list = views[view];
@@ -969,6 +966,22 @@
     var lead = document.createElement("p");
     lead.className = "window-lead";
     lead.textContent = item.lead;
+    var parts = [kicker, title, lead];
+    if (item.measures) {
+      var measures = document.createElement("div");
+      measures.className = "measures";
+      var label = document.createElement("span");
+      label.className = "measures-label";
+      label.textContent = "Measured by";
+      measures.append(label);
+      item.measures.forEach(function (m) {
+        var tag = document.createElement("span");
+        tag.className = "measure";
+        tag.textContent = m;
+        measures.append(tag);
+      });
+      parts.push(measures);
+    }
     var list = document.createElement("ul");
     list.className = "ex";
     item.examples.forEach(function (pair) {
@@ -981,7 +994,11 @@
       li.append(who, what);
       list.append(li);
     });
-    win.append(kicker, title, lead, list);
+    parts.push(list);
+    win.append.apply(win, parts);
+    win.classList.remove("is-fresh");
+    void win.offsetWidth;
+    win.classList.add("is-fresh");
   }
 
   function mark(id) {
@@ -1000,7 +1017,11 @@
     }
   }
 
+  var shown = null;
+
   function select(id) {
+    if (shown === current + ":" + id) return;
+    shown = current + ":" + id;
     mark(id);
     paint(itemById(current, id));
   }
@@ -1016,16 +1037,20 @@
   function funnelView() {
     var wrap = document.createElement("div");
     wrap.className = "funnel";
-    views.funnel.forEach(function (stage) {
+    views.funnel.forEach(function (stage, i) {
       var btn = document.createElement("button");
       btn.type = "button";
       btn.className = "funnel-stage";
       btn.setAttribute("data-id", stage.id);
       btn.setAttribute("aria-pressed", "false");
       btn.style.setProperty("--span", stage.span);
+      btn.style.setProperty("--i", i);
       var name = document.createElement("span");
       name.className = "funnel-name";
-      name.textContent = stage.label;
+      var num = document.createElement("span");
+      num.className = "funnel-num";
+      num.textContent = "0" + (i + 1);
+      name.append(num, document.createTextNode(stage.label));
       var shape = document.createElement("span");
       shape.className = "funnel-shape";
       shape.setAttribute("aria-hidden", "true");
@@ -1088,6 +1113,7 @@
 
   function render(view) {
     current = view;
+    shown = null;
     canvas.replaceChildren(builders[view]());
     bind(canvas);
     select(views[view][0].id);
@@ -1121,6 +1147,5 @@
   });
 
   var hashView = (location.hash || "").replace("#", "");
-  render(views[hashView] ? hashView : "stack");
-  if (views[hashView]) activateTab(hashView);
+  activateTab(views[hashView] ? hashView : "funnel");
 })();
