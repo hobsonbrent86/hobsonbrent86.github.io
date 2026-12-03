@@ -209,4 +209,110 @@
     var hero = document.getElementById("top");
     if (hero) spy.observe(hero);
   }
+
+  var track = document.getElementById("gig-track");
+  if (track) {
+    var originals = Array.prototype.slice.call(track.querySelectorAll(".gig"));
+    var n = originals.length;
+    var dotsBox = document.getElementById("gig-dots");
+    var gigCount = document.getElementById("gig-count");
+    var pad = function (v) { return (v < 10 ? "0" : "") + v; };
+
+    function cloneSet() {
+      var frag = document.createDocumentFragment();
+      originals.forEach(function (gig) {
+        var copy = gig.cloneNode(true);
+        copy.setAttribute("aria-hidden", "true");
+        copy.classList.add("is-clone");
+        frag.append(copy);
+      });
+      return frag;
+    }
+    track.insertBefore(cloneSet(), track.firstChild);
+    track.append(cloneSet());
+
+    var gigs = Array.prototype.slice.call(track.querySelectorAll(".gig"));
+    var current = -1;
+    var ticking = false;
+    var settle = null;
+
+    var dots = originals.map(function () {
+      var dot = document.createElement("span");
+      dotsBox.append(dot);
+      return dot;
+    });
+
+    function setActive(i) {
+      if (i === current) return;
+      current = i;
+      gigs.forEach(function (gig, k) { gig.classList.toggle("is-active", k === i); });
+      var real = i % n;
+      dots.forEach(function (dot, k) { dot.classList.toggle("is-on", k === real); });
+      gigCount.textContent = pad(real + 1) + " / " + pad(n);
+    }
+
+    function leftFor(gig) {
+      return gig.offsetLeft - (track.clientWidth - gig.offsetWidth) / 2;
+    }
+
+    function centered() {
+      var mid = track.scrollLeft + track.clientWidth / 2;
+      var best = 0;
+      var bestDist = Infinity;
+      gigs.forEach(function (gig, k) {
+        var d = Math.abs(gig.offsetLeft + gig.offsetWidth / 2 - mid);
+        if (d < bestDist) { bestDist = d; best = k; }
+      });
+      return best;
+    }
+
+    function jump(i) {
+      track.style.scrollBehavior = "auto";
+      track.style.scrollSnapType = "none";
+      gigs.forEach(function (gig) { gig.style.transition = "none"; });
+      track.scrollLeft = leftFor(gigs[i]);
+      current = -1;
+      setActive(i);
+      track.offsetWidth;
+      track.style.scrollBehavior = "";
+      track.style.scrollSnapType = "";
+      gigs.forEach(function (gig) { gig.style.transition = ""; });
+    }
+
+    function recenter() {
+      var i = centered();
+      if (i < n || i >= 2 * n) jump(n + (i % n));
+    }
+
+    function show(i) {
+      if (i < 0 || i >= gigs.length) i = n + (((i % n) + n) % n);
+      track.scrollTo({ left: leftFor(gigs[i]) });
+      setActive(i);
+    }
+
+    track.addEventListener("scroll", function () {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(function () {
+          ticking = false;
+          setActive(centered());
+        });
+      }
+      clearTimeout(settle);
+      settle = setTimeout(recenter, 160);
+    }, { passive: true });
+
+    gigs.forEach(function (gig, k) {
+      gig.addEventListener("click", function () { if (k !== current) show(k); });
+    });
+    document.getElementById("gig-prev").addEventListener("click", function () { show(current - 1); });
+    document.getElementById("gig-next").addEventListener("click", function () { show(current + 1); });
+    track.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowRight") { event.preventDefault(); show(current + 1); }
+      if (event.key === "ArrowLeft") { event.preventDefault(); show(current - 1); }
+    });
+
+    jump(n);
+    window.addEventListener("resize", function () { jump(n + (current % n)); });
+  }
 })();
